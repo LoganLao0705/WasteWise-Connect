@@ -10,7 +10,14 @@ Built for a community where many people are not confident with apps. The whole
 report takes **three taps and no typing at all**.
 
 🔗 **[Try it](https://loganlao0705.github.io/WasteWise-Connect/?h=TP-01)** ·
-📋 **[Deployment guide](SETUP.md)**
+📋 **[Deployment guide](SETUP.md)** ·
+🎥 **[Demo video](https://loganlao0705.github.io/WasteWise-Connect/video.html)**
+
+---
+
+## Demo video
+
+[▶ Watch the WasteWise Connect demo video](https://loganlao0705.github.io/WasteWise-Connect/video.html) — the intro followed by a full walkthrough of reporting a problem, looping.
 
 ---
 
