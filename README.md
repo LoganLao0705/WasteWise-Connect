@@ -9,7 +9,7 @@ and a timestamp — and the resident can see when it gets cleared.
 Built for a community where many people are not confident with apps. The whole
 report takes **three taps and no typing at all**.
 
-🔗 **[Try it](https://roastedporkbelly.github.io/WasteWise-Connect/?h=TP-01)** ·
+🔗 **[Try it](https://loganlao0705.github.io/WasteWise-Connect/?h=TP-01)** ·
 📋 **[Deployment guide](SETUP.md)**
 
 ---
